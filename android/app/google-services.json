@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "111653824589",
+    "firebase_url": "https://smarttouristapp-8041d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smarttouristapp-8041d",
+    "storage_bucket": "smarttouristapp-8041d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111653824589:android:0af456129e016129efd404",
+        "android_client_info": {
+          "package_name": "com.example.smart_tourist_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT7-1zwvoHGOwfjHTX-D3Xt2p8BzBphso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
