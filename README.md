@@ -61,9 +61,3 @@ The IoT wearable unit is designed to be carried or worn by tourists during excur
 - [ ] AI-based anomalous movement & fall detection.
 - [ ] Multi-language translation support for international tourists.
 - [ ] Automated drone dispatch coordination for remote SOS locations.
-
----
-
-## 📄 License
-
-This project is developed for educational and academic IoT coursework. Licensed under the [MIT License](LICENSE).
